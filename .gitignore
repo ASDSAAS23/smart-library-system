@@ -1,0 +1,30 @@
+# PHP/Database
+php/db.php
+*.php~
+
+# Uploads
+uploads/books/*
+uploads/profiles/*
+!uploads/books/.gitkeep
+!uploads/profiles/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Config
+.env
+.env.local
